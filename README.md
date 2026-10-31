@@ -64,12 +64,28 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-This is a repository for tracking the APIs, SDKs, and other developer resources for Scripps Networks Interactive.
+> **No longer operating.** This company or product has shut down, been discontinued, or been deprecated. This profile is kept as a historical record and is not maintained or rated.
 
-## APIs
+Scripps Networks Interactive, Inc. (NASDAQ: SNI) was a Knoxville, Tennessee lifestyle media company that owned HGTV, Food Network, Travel Channel, DIY Network, Great American Country and Cooking Channel, plus digital properties including ulive. Discovery Communications completed its $14.6B acquisition on 2018-03-06 and renamed itself Discovery, Inc.; the brands now sit inside Warner Bros. Discovery. Scripps Networks Interactive no longer operates as an independent company and publishes no developer program, API or machine-readable contract. Its former corporate domain, scrippsnetworksinteractive.com, has since been re-registered by an unrelated party and now serves an Australian online-gambling affiliate site, so it must not be linked as a company property.
 
-No APIs have been documented yet. Check back for updates.
+**Areas:** Media · Television · Entertainment · Lifestyle Content · Cable Networks · Fortune 1000 · Acquired · Defunct
 
-## Properties
+## Scripps Networks Interactive on APIs.io (historical record)
 
-- [Website](https://www.scripps-networks-interactive.com)
+Everything profiled for Scripps Networks Interactive is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/scripps-networks-interactive/](https://apis.io/providers/scripps-networks-interactive/)** — or go straight to one of the APIs or properties below.
+
+## API Evangelist rating
+
+**Not rated** — this company is recorded as no longer operating, so no score is published. If it is in fact operating, say so on this repository and it will be re-profiled.
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Scripps Networks Interactive: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/scripps-networks-interactive/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
